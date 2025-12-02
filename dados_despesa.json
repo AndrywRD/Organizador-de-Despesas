@@ -1,0 +1,30 @@
+{
+    "lista_nome": [
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "clear"
+    ],
+    "lista": [
+        {
+            "nome": "SPOTIFY",
+            "concluido": false,
+            "valor_despesa": 29.9,
+            "historico": []
+        },
+        {
+            "nome": "PUCPR",
+            "concluido": false,
+            "valor_despesa": 297.0,
+            "historico": []
+        },
+        {
+            "nome": "ANDRYW",
+            "concluido": false,
+            "valor_despesa": 200.0,
+            "historico": []
+        }
+    ]
+}
